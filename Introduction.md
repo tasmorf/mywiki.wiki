@@ -9,6 +9,7 @@ This guide tries to be a bit more complete than that. My view of android develop
 - Client side (front end) development (FED)
 - Object oriented development (OOD)
 - Software development (SD)
+
 USE A PICTURE HERE INSTEAD!!!!!!!
 
 
