@@ -4,7 +4,15 @@ The rest of the subsections here will only cover things from Android's history t
 
 ## Applications are (mostly) written in Java (AD)
 
-The Android OS is based on a Linux distribution, but
+The Android OS is based on a Linux distribution written in C/C++, but applications are mostly written in Java. [Here](https://www.quora.com/Why-are-Android-apps-written-in-Java-but-the-OS-is-written-in-C++)'s a simple explanation as to the why. Since this is the language of choice for the vast majority of Android development, we will be using Java for this guide as well. Additionally, you should be aware that there are indeed other languages that come into play when you develop an Android app (even when you use Java as your main development language):
+- C and C++ can be used in conjunction with Java code, in order to write native code (and use libraries written in those languages). To do that you need to use the [Android NDK](https://developer.android.com/ndk/index.html). I repeat that this is not recommended for the vast majority of app development, and the support for the NDK is not as good as the support for the Java SDK.
+- The current official build system for Android is called Gradle (we will cover this later), and it uses Groovy for the build files.
+- In order to define UI layouts for different screens of your app, you will be using XML.
+- A new language has been introduced in order to simplify Android development even further, called [Kotlin](https://kotlinlang.org/). It can work seamlessly with existing Java code, making the transition to it pretty simple. Since it doesn't have a huge adoption yet, we won't be covering it in the guide presently. This might change int he future though.
+
+Android has a powerful framework that allows you to run [Web Apps](https://developer.android.com/guide/webapps/index.html) within their browser. Some people even have 'apps' that you can download from the Play Store, that simply contain a WebView serving their Web App. I'd argue this is not a great idea. In general Web Apps tend to introduce several problems of their own, aggravated  
+
+Finally, there are several solutions out there, that allow you to write code in different languages that eitehr translates in native code, or 
 
 ## It has lots of versions (MD)
 
@@ -21,3 +29,5 @@ The Android OS can be found in a huge range of devices like:
 - [Car systems](https://www.android.com/intl/en_uk/auto/) 
 - Pretty much [anything that can run code](http://www.makeuseof.com/tag/6-unusual-devices-you-will-find-android-installed-on/) 
 Again, as you can imagine, supporting devices of all those different sizes and capabilities can prove to be quite a bit of a challenge, and is completely different than any other piece of development you might have done before.
+
+## You get Applications through the Play Store (MD)
