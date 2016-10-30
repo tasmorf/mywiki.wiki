@@ -9,6 +9,8 @@ This guide tries to be a bit more complete than that. My view of android develop
 - Client side (front end) development (FED)
 - Object oriented development (OOD)
 - Software development (SD)
+USE A PICTURE HERE INSTEAD!!!!!!!
+
 
 In order to be an effective android developer, you have to have knowledge from all levels of the pyramid. Although the top is very important, most of the time, it's the lower level concepts that will trip you up. Within the rest of the guide, I will try to label each section ,so that you know to which section of the pyramid it belongs to. Depending on your level/field of knowledge you might want to skip sections labeled in a specific way. For example, here's a list of various types of developers, and the relevant sections they will mostly be interested in:
 
