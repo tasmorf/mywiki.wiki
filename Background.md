@@ -45,7 +45,7 @@ Here's a piece of information that will help you understand quite a few things a
 - .. and more
 Because of all of this, we will actually dedicate a few sections on how to integrate with some parts of the library, just so you can get a feel of what it involves.
 
-## You mostly get Applications through the Play Store (MD)
+## You mostly get Applications through the Play Store (AD)
 
 Even if you don't use Play Services in your app though, there's one more dependency on Google that you can't really avoid: the Google Play Store belongs to Google, and is by far the largest market for android apps. That means that you can develop an android app however you want, but in order to release to the Play Store, you will have to adhere to their [Terms or Service](https://play.google.com/about/play-terms.html) Now if you have a problem with that, there are always [alternative stores](http://www.digitaltrends.com/mobile/android-app-stores/) out there, but they command a really small piece of the market. 
 
